@@ -3,12 +3,24 @@
   "version": "0.2.0",
   "private": true,
   "type": "module",
-  "exports": { "./tui": "./tui.tsx" },
-  "scripts": { "test": "node --test test/*.test.ts" },
+  "exports": {
+    "./tui": "./tui.tsx"
+  },
+  "scripts": {
+    "test": "node --test ./test/git.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
   "peerDependencies": {
     "@opencode/plugin": "2.6.4",
     "@opentui/core": "0.9.18",
     "@opentui/solid": "0.9.18",
     "solid-js": "1.9.17"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "24.19.5"
   }
 }

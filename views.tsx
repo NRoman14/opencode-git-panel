@@ -1,8 +1,8 @@
 import { createMemo, For } from 'solid-js';
 import type { Context } from '@opencode/plugin/tui/context';
 import type { ScrollBoxRenderable } from '@opentui/core';
-import type { DocumentContext } from '../shared/documents.ts';
-import { onLeftClick } from '../shared/mouse.ts';
+import type { DocumentContext } from './lib/documents.ts';
+import { onLeftClick } from './lib/mouse.ts';
 import { clean, diffRows } from './git.ts';
 
 export function Difference(props: { context: Context; panel: DocumentContext; text: string; path: string; commit: string; parent?: string }) {

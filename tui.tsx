@@ -2,13 +2,13 @@ import { Plugin } from '@opencode/plugin/tui';
 import { createEffect, createMemo, createSignal, For, Show } from 'solid-js';
 import type { ScrollBoxRenderable } from '@opentui/core';
 import { basename } from 'node:path';
-import { getPanelRegistry } from '../shared/panels/registry.ts';
-import type { PanelContext } from '../shared/panels/contract.ts';
-import { getDocumentRegistry } from '../shared/documents.ts';
-import { onLeftClick } from '../shared/mouse.ts';
+import { getPanelRegistry } from './lib/panels/registry.ts';
+import type { PanelContext } from './lib/panels/contract.ts';
+import { getDocumentRegistry } from './lib/documents.ts';
+import { onLeftClick } from './lib/mouse.ts';
 import { clean, history, detail, difference, type History, type CommitDetail, type ChangedFile } from './git.ts';
 import { Difference } from './views.tsx';
-import { explorerColors, fileIcon } from '../archivos-panel/colors.mjs';
+import { explorerColors, fileIcon } from './colors.mjs';
 
 const ID = 'personal.git';
 export default Plugin.define({ id: 'personal.git-panel', setup(context) {
